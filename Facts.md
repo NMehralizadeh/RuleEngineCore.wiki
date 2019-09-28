@@ -1,5 +1,3 @@
-# Facts
-
 Every condition attribute uses some facts that you put into the `Facts` object. For this reason, you must make an instantiate of `Facts` class and put everything that you will need in condition block. And you will pass these facts when you want execute a rule.<br />
 _**Notice:**_ If you forget to put a key value in facts and ask facts object to get this value, it must raise an error.
 
