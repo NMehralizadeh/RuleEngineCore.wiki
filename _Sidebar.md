@@ -4,3 +4,4 @@
 + [Annotation](https://github.com/NMehralizadeh/RuleEngineCore/wiki/Annotation)<br/>
     - [ActionAttribute](https://github.com/NMehralizadeh/RuleEngineCore/wiki/ActionAttribute)<br/>
     - [ConditionAttribute](https://github.com/NMehralizadeh/RuleEngineCore/wiki/ConditionAttribute)<br/>
+    - [RuleAttribute](https://github.com/NMehralizadeh/RuleEngineCore/wiki/RuleAttribute)<br/>
