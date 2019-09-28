@@ -2,9 +2,10 @@ Every [condition attribute](https://github.com/NMehralizadeh/RuleEngineCore/wiki
 _**Notice:**_ If you forget to put a key value in facts and ask facts object to get this value, it must raise an error.
 
 ## Example
-`var facts = new Facts();` <br />
-`facts.Put("Birthdate", new DateTime(1988, 11, 23));`<br />
-`facts.Put("NationalId", "1234567890");`
+```
+var facts = new Facts();
+facts.Put("Birthdate", new DateTime(1988, 11, 23));
+facts.Put("NationalId", "1234567890");
 
-`Rule MyRule = new Rule(new IdentificationRule());`<br />
-`MyRule.Execute(facts);`<br />
+Rule MyRule = new Rule(new IdentificationRule());
+MyRule.Execute(facts);
